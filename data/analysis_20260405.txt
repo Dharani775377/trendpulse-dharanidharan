@@ -1,0 +1,215 @@
+======================================================
+  TrendPulse — Task 3: Data Analysis
+  Run at: 2026-04-05 21:43:36
+======================================================
+Loading: data\cleaned_trends_20260405.csv
+  76 rows × 7 columns loaded.
+
+
+────────────────────────────────────────────────────
+  1. Dataset Overview
+────────────────────────────────────────────────────
+  Rows        : 76
+  Columns     : ['post_id', 'title', 'category', 'score', 'num_comments', 'author', 'collected_at']
+
+  Column dtypes:
+    post_id         int64
+    title           str
+    category        str
+    score           int64
+    num_comments    int64
+    author          str
+    collected_at    datetime64[us]
+
+  Nulls: none ✓
+
+  Collection window:
+    Earliest : 2026-04-05 21:01:35
+    Latest   : 2026-04-05 21:22:35
+
+────────────────────────────────────────────────────
+  2. Global Descriptive Statistics
+────────────────────────────────────────────────────
+
+  SCORE
+    Count    : 76
+    Mean     : 184.97
+    Median   : 79.00
+    Std Dev  : 242.52
+    Variance : 58,816.99
+    Min      : 4
+    Max      : 1,059
+    Q1       : 31.50
+    Q3       : 203.75
+    IQR      : 172.25
+    Skewness : 1.31  (right-skewed)
+
+  NUM_COMMENTS
+    Count    : 76
+    Mean     : 86.05
+    Median   : 34.50
+    Std Dev  : 135.88
+    Variance : 18,462.50
+    Min      : 0
+    Max      : 802
+    Q1       : 6.00
+    Q3       : 117.75
+    IQR      : 111.75
+    Skewness : 1.14  (right-skewed)
+
+────────────────────────────────────────────────────
+  3. Per-Category Breakdown
+────────────────────────────────────────────────────
+
+  Category         Count   Share  AvgScore  MedScore  AvgCmts  MedCmts  TotalScore
+  --------------- ------ ------- --------- --------- -------- -------- -----------
+  technology          25   32.9%     253.3     171.0    110.8     64.0       6,333
+  sports               6    7.9%     195.7      80.0    102.8     51.5       1,174
+  worldnews            9   11.8%     184.8      86.0    108.0    101.0       1,663
+  entertainment       25   32.9%     156.6      75.0     55.5     17.0       3,916
+  science             11   14.5%      88.4      40.0     72.2     15.0         972
+
+  Highest avg score   : technology (253.32)
+  Most stories        : technology (25 stories)
+  Most comments (avg) : technology (110.80)
+
+────────────────────────────────────────────────────
+  4. Engagement Metrics
+────────────────────────────────────────────────────
+
+  Engagement Ratio  (comments ÷ score)
+    Mean   : 0.44
+    Median : 0.37
+    Max    : 1.45
+
+  Engagement Index  ((score + comments) / 2)
+    Mean   : 135.51
+    Median : 65.75
+    Max    : 930.50
+
+  Per-category averages:
+  Category         Avg Ratio  Avg Index
+  --------------- ---------- ----------
+  technology           0.409      182.1
+  sports               0.638      149.2
+  worldnews            0.569      146.4
+  entertainment        0.341      106.1
+  science              0.509       80.3
+
+────────────────────────────────────────────────────
+  5. Outlier Detection (Z-Score Method)
+────────────────────────────────────────────────────
+
+  SCORE  (threshold: |z| > 2.0)
+    Outliers found: 6 of 76 stories (7.9%)
+    Title                                                     Value      Z
+    ------------------------------------------------------- ------- ------
+    Tell HN: Anthropic no longer allowing Claude Code subs    1,059   3.60
+    Sweden goes back to basics, swapping screens for books      898   2.94
+    Show HN: A game where you build a GPU                       846   2.73
+    Steam on Linux Use Skyrocketed Above 5% in March            781   2.46
+    Show HN: I built a frontpage for personal blogs             763   2.38
+
+  NUM_COMMENTS  (threshold: |z| > 2.0)
+    Outliers found: 4 of 76 stories (5.3%)
+    Title                                                     Value      Z
+    ------------------------------------------------------- ------- ------
+    Tell HN: Anthropic no longer allowing Claude Code subs      802   5.27
+    SpaceX files to go public                                   574   3.59
+    Sweden goes back to basics, swapping screens for books      432   2.55
+    Steam on Linux Use Skyrocketed Above 5% in March            365   2.05
+
+────────────────────────────────────────────────────
+  6. Correlation Analysis
+────────────────────────────────────────────────────
+
+  Global Pearson r (score vs comments): 0.8226
+  Interpretation: strong positive correlation
+
+  Per-category Pearson r:
+  Category               r  Interpretation
+  --------------- --------  -------------------------
+  entertainment     0.9267  strong positive
+  science           0.9290  strong positive
+  sports            0.9906  strong positive
+  technology        0.8155  strong positive
+  worldnews         0.8784  strong positive
+
+────────────────────────────────────────────────────
+  7. Top 5 Stories per Category
+────────────────────────────────────────────────────
+
+  [ENTERTAINMENT]
+  #    Score  Comments  Title
+  ─── ────── ─────────  ──────────────────────────────────────────────────
+  1      898       432  Sweden goes back to basics, swapping screens for books in th
+  2      763       191  Show HN: I built a frontpage for personal blogs
+  3      536       182  The FAA’s flight restriction for drones is an attempt to cri
+  4      202        56  Show HN: Postgres extension for BM25 relevance-ranked full-t
+  5      190        75  Firm boosts H.264 streaming license fees from $100k up to st
+
+  [SCIENCE]
+  #    Score  Comments  Title
+  ─── ────── ─────────  ──────────────────────────────────────────────────
+  1      397       574  SpaceX files to go public
+  2      162        66  My Google Workspace account suspension
+  3      146        50  GitHub Monaspace Case Study
+  4       93        17  Show HN: NASA Artemis II Mission Timeline Tracker
+  5       54        48  A case study in testing with 100+ Claude agents in parallel
+
+  [SPORTS]
+  #    Score  Comments  Title
+  ─── ────── ─────────  ──────────────────────────────────────────────────
+  1      781       365  Steam on Linux Use Skyrocketed Above 5% in March
+  2      209       137  When legal sports betting surges, so do Americans' financial
+  3       96        42  Sopwith – 1984 Game (2000)
+  4       64        61  Extra usage credit for Pro, Max, and Team plans
+  5       16         3  Power-washing, pool-cleaning and mowing – playing games abou
+
+  [TECHNOLOGY]
+  #    Score  Comments  Title
+  ─── ────── ─────────  ──────────────────────────────────────────────────
+  1    1,059       802  Tell HN: Anthropic no longer allowing Claude Code subscripti
+  2      846       169  Show HN: A game where you build a GPU
+  3      721       147  Show HN: Apfel – The free AI already on your Mac
+  4      620       187  Embarrassingly simple self-distillation improves code genera
+  5      461       208  Apple approves driver that lets Nvidia eGPUs work with Arm M
+
+  [WORLDNEWS]
+  #    Score  Comments  Title
+  ─── ────── ─────────  ──────────────────────────────────────────────────
+  1      587       208  Qwen3.6-Plus: Towards real world agents
+  2      474       350  The threat is comfortable drift toward not understanding wha
+  3      295       148  Renewables reached nearly 50% of global electricity capacity
+  4      133       101  The Australian government has announced gambling advertising
+  5       86       120  Iran war sparks renewables boom as Europeans rush to buy sol
+
+────────────────────────────────────────────────────
+  8. Global Top 10 Stories (All Categories)
+────────────────────────────────────────────────────
+
+  #    Score  Comments Category         Title
+  ─── ────── ───────── ───────────────  ──────────────────────────────────────────────────
+  1    1,059       802 technology       Tell HN: Anthropic no longer allowing Claude Code 
+  2      898       432 entertainment    Sweden goes back to basics, swapping screens for b
+  3      846       169 technology       Show HN: A game where you build a GPU
+  4      781       365 sports           Steam on Linux Use Skyrocketed Above 5% in March
+  5      763       191 entertainment    Show HN: I built a frontpage for personal blogs
+  6      721       147 technology       Show HN: Apfel – The free AI already on your Mac
+  7      620       187 technology       Embarrassingly simple self-distillation improves c
+  8      587       208 worldnews        Qwen3.6-Plus: Towards real world agents
+  9      536       182 entertainment    The FAA’s flight restriction for drones is an atte
+  10     474       350 worldnews        The threat is comfortable drift toward not underst
+
+────────────────────────────────────────────────────
+  9. Score Distribution Buckets
+────────────────────────────────────────────────────
+
+  Range         Count   Share  Bar
+  ──────────── ────── ───────  ──────────────────────────────
+  1–10              8   10.5%  █████
+  11–50            19   25.0%  ████████████
+  51–100           15   19.7%  █████████
+  101–200          14   18.4%  █████████
+  201–500          11   14.5%  ███████
+  500+              9   11.8%  █████

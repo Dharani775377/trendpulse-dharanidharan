@@ -1,0 +1,77 @@
+post_id,title,category,score,num_comments,author,collected_at
+47612601,"Sweden goes back to basics, swapping screens for books in the classroom",entertainment,898,432,novaRom,2026-04-05 21:11:22
+47625952,Show HN: I built a frontpage for personal blogs,entertainment,763,191,ramkarthikk,2026-04-05 21:04:44
+47633947,The FAA’s flight restriction for drones is an attempt to criminalize filming ICE,entertainment,536,182,detaro,2026-04-05 21:06:02
+47589856,Show HN: Postgres extension for BM25 relevance-ranked full-text search,entertainment,202,56,tjgreen,2026-04-05 21:11:52
+47630109,Firm boosts H.264 streaming license fees from $100k up to staggering $4.5M,entertainment,190,75,MaximilianEmel,2026-04-05 21:08:36
+47639567,Show HN: TurboQuant-WASM – Google's vector quantization in the browser,entertainment,157,6,teamchong,2026-04-05 21:04:38
+47606560,"Show HN: Dull – Instagram Without Reels, YouTube Without Shorts (iOS)",entertainment,152,117,kasparnoor,2026-04-05 21:09:24
+47621438,Show HN: Made a little Artemis II tracker,entertainment,151,57,codingmoh,2026-04-05 21:09:56
+47639303,"Show HN: I made open source, zero power PCB hackathon badges",entertainment,141,11,kaipereira,2026-04-05 21:02:31
+47642601,Show HN: M. C. Escher spiral in WebGL inspired by 3Blue1Brown,entertainment,132,20,laszlokorte,2026-04-05 21:02:33
+47612321,Show HN: I built a DNS resolver from scratch in Rust – no DNS libraries,entertainment,113,65,rdme,2026-04-05 21:12:26
+47645025,"Show HN: Contrapunk – Real-time counterpoint harmony from guitar input, in Rust",entertainment,82,36,waveywaves,2026-04-05 21:03:27
+47612277,Almighty Lisp: Lisp and Emacs Essentials Book,entertainment,75,4,nemoniac,2026-04-05 21:11:36
+47642275,"Netflix must refund customers for years of price hikes, Italian court rules",entertainment,58,6,xbmcuser,2026-04-05 21:06:20
+47626598,Show HN: ctx – an Agentic Development Environment (ADE),entertainment,50,52,luca-ctx,2026-04-05 21:08:17
+47613118,Show HN: I built a small app for FSI German Course,entertainment,44,13,syedmsawaid,2026-04-05 21:02:37
+47631648,Automatic Textbook Formalization,entertainment,43,17,tzury,2026-04-05 21:12:24
+47646504,Show HN: OsintRadar – Curated directory for osint tools,entertainment,38,5,lexalizer,2026-04-05 21:02:23
+47631030,Show HN: Ismcpdead.com – Live dashboard tracking MCP adoption and sentiment,entertainment,35,23,sagirodin,2026-04-05 21:10:08
+47632692,Show HN: Mtproto.zig – High-performance Telegram proxy with DPI evasion,entertainment,21,14,slp3r,2026-04-05 21:09:50
+47638532,"Show HN: Ownscribe – local meeting transcription, summarization and search",entertainment,12,0,paberr,2026-04-05 21:08:53
+47640770,Show HN: DocMason – Agent Knowledge Base for local complex office files,entertainment,8,0,Jet_Xu,2026-04-05 21:08:28
+47643637,Show HN: Dev Personality Test,entertainment,6,3,4m1rk,2026-04-05 21:09:06
+47646553,The SimCity Planning Commission Handbook (2024),entertainment,5,0,Tomte,2026-04-05 21:10:55
+47647247,Show HN: ImPlot v1.0 – 6 years of Immediate-mode plotting for Dear ImGui,entertainment,4,2,brenocq,2026-04-05 21:08:30
+47604155,SpaceX files to go public,science,397,574,nutjob2,2026-04-05 21:10:10
+47648404,My Google Workspace account suspension,science,162,66,zenincognito,2026-04-05 21:02:02
+47588349,GitHub Monaspace Case Study,science,146,50,homebrewer,2026-04-05 21:14:07
+47609725,Show HN: NASA Artemis II Mission Timeline Tracker,science,93,17,AustinDev,2026-04-05 21:22:35
+47629485,A case study in testing with 100+ Claude agents in parallel,science,54,48,thejash,2026-04-05 21:07:05
+47607394,SolveSpace (open source 2D/3D CAD) working on Windows 2000 (2025),science,40,6,ruevs,2026-04-05 21:15:09
+47624879,Switzerland hosts 'CERN of semiconductor research',science,34,6,teleforce,2026-04-05 21:19:14
+47611993,VR Realizes the Cyberspace Metaphor,science,15,15,dryadin,2026-04-05 21:04:03
+47645240,SpaceX Pushes Back Crucial Starship Test Launch,science,12,8,bookmtn,2026-04-05 21:10:24
+47609883,"Salomi, a research repo on extreme low-bit transformer quantization",science,12,4,Edward9055,2026-04-05 21:21:56
+47645926,The Spaceballs sequel will be released in April next year,science,7,0,WaitWaitWha,2026-04-05 21:09:02
+47609564,Steam on Linux Use Skyrocketed Above 5% in March,sports,781,365,hkmaxpro,2026-04-05 21:08:08
+47639727,"When legal sports betting surges, so do Americans' financial problems",sports,209,137,pseudolus,2026-04-05 21:04:19
+47641615,Sopwith – 1984 Game (2000),sports,96,42,elvis70,2026-04-05 21:04:59
+47633676,"Extra usage credit for Pro, Max, and Team plans",sports,64,61,angst,2026-04-05 21:06:27
+47644726,"Power-washing, pool-cleaning and mowing – playing games about mundane jobs",sports,16,3,andsoitis,2026-04-05 21:04:12
+47621557,Show HN: SkiFlee (an HTML5 game),sports,8,9,BSTRhino,2026-04-05 21:22:22
+47633396,Tell HN: Anthropic no longer allowing Claude Code subscriptions to use OpenClaw,technology,1059,802,firloop,2026-04-05 21:03:22
+47640728,Show HN: A game where you build a GPU,technology,846,169,Jaso1024,2026-04-05 21:01:55
+47624645,Show HN: Apfel – The free AI already on your Mac,technology,721,147,franze,2026-04-05 21:05:13
+47637757,Embarrassingly simple self-distillation improves code generation,technology,620,187,Anon84,2026-04-05 21:03:08
+47640380,Apple approves driver that lets Nvidia eGPUs work with Arm Macs,technology,461,208,naves,2026-04-05 21:03:06
+47633855,Claude Code Found a Linux Vulnerability Hidden for 23 Years,technology,402,253,eichin,2026-04-05 21:04:07
+47647455,"A Claude Code skill that makes Claude talk like a caveman, cutting token use",technology,289,191,tosh,2026-04-05 21:01:37
+47621792,Post Mortem: axios NPM supply chain compromise,technology,283,135,JeanMeche,2026-04-05 21:04:52
+47640875,"LLM Wiki – example of an ""idea file""",technology,253,77,tamnd,2026-04-05 21:02:20
+47649117,Someone at BrowserStack Is Leaking Users' Email Address,technology,225,56,m_km,2026-04-05 21:01:41
+47645432,Introduction to Computer Music (2009) [pdf],technology,193,58,luu,2026-04-05 21:02:10
+47641788,Iranian missile blitz takes down AWS data centers in Bahrain and Dubai,technology,172,152,lschueller,2026-04-05 21:04:31
+47639779,"Show HN: sllm – Split a GPU node with other developers, unlimited tokens",technology,171,85,jrandolf,2026-04-05 21:02:42
+47606244,Training mRNA Language Models Across 25 Species for $165,technology,144,33,maziyar,2026-04-05 21:03:43
+47648828,"Eight years of wanting, three months of building with AI",technology,76,15,brilee,2026-04-05 21:01:35
+47590230,Costco sued for seeking refunds on tariffs customers paid,technology,75,64,AdmiralAsshat,2026-04-05 21:03:40
+47645468,Writing Lisp is AI resistant and I'm sad,technology,71,77,djha-skin,2026-04-05 21:03:12
+47645235,Brain scans reveal how to enters a psychedelic-like trance without drugs,technology,69,21,ingenika,2026-04-05 21:04:27
+47587089,"Zml-smi: universal monitoring tool for GPUs, TPUs and NPUs",technology,66,11,steeve,2026-04-05 21:02:27
+47649811,"Japanese, French and Omani Vessels Cross Strait of Hormuz",technology,55,13,vrganj,2026-04-05 21:01:47
+47650089,EPA Official in Charge of Methane Regs Wrote Oil Industry Argument Against Them,technology,35,2,Jimmc414,2026-04-05 21:01:39
+47650022,Banray.eu: Raising awareness of the terrible idea that is always-on AI glasses,technology,17,3,ChrisArchitect,2026-04-05 21:03:16
+47648226,SpaceX and OpenAI: The Mega IPO Grift [video],technology,14,6,throw0101c,2026-04-05 21:03:47
+47648529,Right to repair: Why the US military can't fix much of its own equipment,technology,11,4,scythe,2026-04-05 21:03:33
+47610593,Elizabeth I's Manuscript of Pierre Boaistuau's Histoires Prodigieuses (1559),technology,5,1,benbreen,2026-04-05 21:03:55
+47615002,Qwen3.6-Plus: Towards real world agents,worldnews,587,208,pretext,2026-04-05 21:07:30
+47647788,The threat is comfortable drift toward not understanding what you're doing,worldnews,474,350,zaikunzhang,2026-04-05 21:01:49
+47615756,Renewables reached nearly 50% of global electricity capacity last year,worldnews,295,148,Growtika,2026-04-05 21:10:19
+47618221,The Australian government has announced gambling advertising reforms,worldnews,133,101,gostsamo,2026-04-05 21:14:18
+47601310,"Iran war sparks renewables boom as Europeans rush to buy solar, heat pumps, EVs",worldnews,86,120,vrganj,2026-04-05 21:20:03
+47645817,How Pope Leo is pushing back on divine justification of war,worldnews,49,32,1659447091,2026-04-05 21:04:34
+47625860,Ubuntu now has higher system hardware requirements than Windows 11,worldnews,24,10,bundie,2026-04-05 21:21:08
+47613668,Show HN: Abject: the first self-aware object runtime,worldnews,10,3,mempko,2026-04-05 21:22:12
+47648177,China Edges Past U.S. in Global Approval Ratings,worldnews,5,0,KnuthIsGod,2026-04-05 21:11:09
